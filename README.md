@@ -8,6 +8,12 @@ Projet du module **Machine Learning** (2026-2027) – IIT (Institut Internationa
 
 ---
 
+## Aperçu
+
+<img src="docs/captures/application.jpg" alt="Une réservation faite 180 jours à l'avance : 69 % de risque d'annulation" width="560">
+
+---
+
 ## Le problème
 
 | | |
